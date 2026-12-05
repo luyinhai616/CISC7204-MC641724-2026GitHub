@@ -6,6 +6,9 @@ First-order delivery experience and 180-day repeat purchasing. Olist is the main
 
 **Companion GitHub repository**  
 
+The project data archive is available in GitHub Releases due to GitHub's file size limit.
+
+[Download Project.Data.zip (112 MB)](https://github.com/luyinhai616/CISC7204-MC641724-2026GitHub/releases/download/v1.0/Project.Data.zip)
 
 ## Archive contents
 
