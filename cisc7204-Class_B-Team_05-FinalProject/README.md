@@ -5,7 +5,7 @@
 First-order delivery experience and 180-day repeat purchasing. Olist is the main prediction dataset. The separate UCI Online Retail II section describes retail customer segments.
 
 **Companion GitHub repository**  
-
+https://github.com/luyinhai616/CISC7204-MC641724-2026GitHub/tree/main/cisc7204-Class_B-Team_05-FinalProject
 The project data archive is available in GitHub Releases due to GitHub's file size limit.
 
 [Download Project.Data.zip (112 MB)](https://github.com/luyinhai616/CISC7204-MC641724-2026GitHub/releases/download/v1.0/Project.Data.zip)
